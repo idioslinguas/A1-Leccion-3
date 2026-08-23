@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>idíoslinguas - English A1 Mastery (Tema 3)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0077b6',
+                            700: '#16467d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-brand { font-family: 'Fredoka', sans-serif; }
+        .tab-active { border-bottom: 3px solid #0077b6; color: #0077b6; font-weight: 600; }
+        .dark .tab-active { border-bottom: 3px solid #38bdf8; color: #38bdf8; }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-full flex flex-col transition-colors duration-200">
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Idiolinguas Brand Logo Integration -->
+                <div class="flex items-center space-x-3 sm:space-x-4">
+                    <div class="relative flex items-center justify-center p-1.5 bg-slate-100 dark:bg-slate-700/60 rounded-2xl border border-slate-200 dark:border-slate-600 shadow-sm">
+                        <!-- Idiolinguas SVG Emblem -->
+                        <svg viewBox="0 0 500 560" class="w-12 h-12 sm:w-14 sm:h-14 drop-shadow-sm" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <filter id="soft-shadow-hdr" x="-10%" y="-10%" width="120%" height="120%">
+                                    <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+                                </filter>
+                            </defs>
+                            <g transform="translate(10, 20)">
+                                <path d="M 80,240 C 40,110 180,20 330,48 C 404,61 426,128 377,172 C 306,238 112,326 80,240 Z" fill="none" stroke="#e63946" stroke-width="17" stroke-linecap="round" />
+                                <path d="M 356,76 C 413,142 400,283 312,362 C 220,436 84,371 106,279" fill="none" stroke="#ffb703" stroke-width="15" stroke-linecap="round" />
+                                <path d="M 84,296 C 128,393 268,406 356,327" fill="none" stroke="#2a9d8f" stroke-width="15" stroke-linecap="round" />
+                                <g filter="url(#soft-shadow-hdr)">
+                                    <circle cx="230" cy="200" r="110" fill="#ffffff" stroke="#0077b6" stroke-width="11"/>
+                                    <ellipse cx="230" cy="200" rx="52" ry="110" fill="none" stroke="#0077b6" stroke-width="6"/>
+                                    <line x1="120" y1="200" x2="340" y2="200" stroke="#0077b6" stroke-width="6"/>
+                                    <line x1="142" y1="145" x2="318" y2="145" stroke="#0077b6" stroke-width="4.5"/>
+                                    <line x1="142" y1="255" x2="318" y2="255" stroke="#0077b6" stroke-width="4.5"/>
+                                </g>
+                                <g transform="translate(252, 118)">
+                                    <rect x="0" y="0" width="48" height="30" rx="4" fill="#b71c1c"/>
+                                    <path d="M 0,0 H 24 V 16 H 0 Z" fill="#0d47a1"/>
+                                    <line x1="0" y1="9" x2="48" y2="9" stroke="#ffffff" stroke-width="3"/>
+                                    <line x1="0" y1="18" x2="48" y2="18" stroke="#ffffff" stroke-width="3"/>
+                                    <line x1="0" y1="27" x2="48" y2="27" stroke="#ffffff" stroke-width="3"/>
+                                </g>
+                                <g transform="translate(110, 100)" filter="url(#soft-shadow-hdr)">
+                                    <path d="M 50,40 A 46,46 0 1 1 102,113 L 81,134 L 87,107 A 46,46 0 0 1 50,40 Z" fill="#0077b6"/>
+                                    <text x="75" y="88" font-family="Fredoka, sans-serif" font-weight="bold" font-size="44" fill="#ffffff" text-anchor="middle">i</text>
+                                </g>
+                                <g transform="translate(240, 150)" filter="url(#soft-shadow-hdr)">
+                                    <path d="M 45,35 A 42,42 0 1 1 87,102 L 81,119 L 64,100 A 42,42 0 0 1 45,35 Z" fill="#2a9d8f"/>
+                                    <text x="66" y="80" font-family="Fredoka, sans-serif" font-weight="bold" font-size="40" fill="#ffffff" text-anchor="middle">l</text>
+                                </g>
+                            </g>
+                        </svg>
+                        <span class="absolute -bottom-1 -right-1 bg-brand-600 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-full shadow">T3</span>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center space-x-1.5">
+                            <span class="font-brand font-extrabold text-xl sm:text-2xl text-slate-800 dark:text-white tracking-tight">
+                                idíos<span class="text-sky-600 dark:text-sky-400">linguas</span>
+                            </span>
+                            <span class="text-xs text-amber-500 font-bold">🍃</span>
+                        </div>
+                        <h1 class="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400">
+                            English A1 Mastery: <span class="text-brand-600 dark:text-brand-400 font-bold">Lección 3</span>
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="flex items-center space-x-2 sm:space-x-3">
+                    <!-- Audio Speed Indicator -->
+                    <button id="tts-voice-toggle" onclick="toggleTtsSpeed()" class="text-xs bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-600 flex items-center space-x-1 transition">
+                        <span>🔊 Audio: <strong id="speed-text">Normal</strong></span>
+                    </button>
+                    <!-- Dark Mode Toggle -->
+                    <button onclick="toggleDarkMode()" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-600 transition" title="Cambiar tema">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="flex space-x-8 mt-1 overflow-x-auto no-scrollbar">
+                <button onclick="switchTab('vocab')" id="tab-vocab" class="tab-btn py-3 px-1 text-sm sm:text-base text-slate-600 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-500 transition whitespace-nowrap tab-active">
+                    📚 Vocabulario y Gramática (4 Categorías)
+                </button>
+                <button onclick="switchTab('dialogues')" id="tab-dialogues" class="tab-btn py-3 px-1 text-sm sm:text-base text-slate-600 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-500 transition whitespace-nowrap">
+                    💬 Conversaciones Prácticas
+                </button>
+                <button onclick="switchTab('exercises')" id="tab-exercises" class="tab-btn py-3 px-1 text-sm sm:text-base text-slate-600 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-500 transition whitespace-nowrap">
+                    ✍️ Ejercicios Interactivos (40)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- SECTION 1: VOCABULARY HUB -->
+        <section id="section-vocab" class="space-y-6">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300">Academia idíoslinguas</span>
+                        <span class="text-xs text-slate-400">• Nivel A1</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-900 dark:text-white mt-1">Módulo de Vocabulario y Gramática Tema 3</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Aprende sobre artículos (a, an, the), objetos, plurales irregulares, demostrativos (this/that/these/those), ropa y adjetivos.</p>
+                </div>
+                <!-- Filters -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterVocab('all')" class="vocab-filter-btn px-3 py-1.5 text-xs sm:text-sm rounded-lg bg-brand-600 text-white font-medium shadow-sm transition" data-cat="all">Todos</button>
+                    <button onclick="filterVocab('articles')" class="vocab-filter-btn px-3 py-1.5 text-xs sm:text-sm rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium hover:bg-slate-200 transition" data-cat="articles">Artículos & Objetos</button>
+                    <button onclick="filterVocab('plurals')" class="vocab-filter-btn px-3 py-1.5 text-xs sm:text-sm rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium hover:bg-slate-200 transition" data-cat="plurals">Plurales Reg. e Irreg.</button>
+                    <button onclick="filterVocab('demonstratives')" class="vocab-filter-btn px-3 py-1.5 text-xs sm:text-sm rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium hover:bg-slate-200 transition" data-cat="demonstratives">Demostrativos & Ropa</button>
+                    <button onclick="filterVocab('adjectives')" class="vocab-filter-btn px-3 py-1.5 text-xs sm:text-sm rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium hover:bg-slate-200 transition" data-cat="adjectives">Adjetivos Calificativos</button>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="relative">
+                <input type="text" id="vocab-search" oninput="searchVocab()" placeholder="Buscar objeto, adjetivo, plural o palabra en inglés/español..." class="w-full pl-10 pr-4 py-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-brand-500 outline-none text-slate-800 dark:text-slate-100 shadow-sm">
+                <span class="absolute left-3.5 top-3.5 text-slate-400">🔍</span>
+            </div>
+
+            <!-- Cards Grid -->
+            <div id="vocab-cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- SECTION 2: CONVERSATIONS -->
+        <section id="section-dialogues" class="hidden space-y-6">
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700">
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Conversaciones en Contexto Real</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Escucha y practica diálogos utilizando ropa, objetos del aula, demostrativos y descripciones con adjetivos.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="dialogues-container">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- SECTION 3: EXERCISES (40 total) -->
+        <section id="section-exercises" class="hidden space-y-6">
+            <!-- Score & Progress Banner -->
+            <div class="bg-gradient-to-r from-brand-600 via-sky-600 to-indigo-700 text-white p-6 rounded-2xl shadow-md flex flex-col md:flex-row items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-sky-200">idíoslinguas Assessment</span>
+                    <h2 class="text-2xl font-bold">40 Ejercicios Prácticos - Tema 3</h2>
+                    <p class="text-sm text-sky-100 mt-1">Demuestra tu conocimiento sobre artículos, plurales, demostrativos, objetos, ropa y adjetivos.</p>
+                </div>
+                <div class="flex items-center space-x-6 bg-white/10 backdrop-blur-md px-6 py-3 rounded-xl border border-white/20">
+                    <div class="text-center">
+                        <div class="text-xs text-sky-100">Progreso</div>
+                        <div class="text-xl font-bold" id="quiz-progress">0 / 40</div>
+                    </div>
+                    <div class="h-8 w-px bg-white/20"></div>
+                    <div class="text-center">
+                        <div class="text-xs text-sky-100">Puntaje</div>
+                        <div class="text-xl font-bold text-amber-300" id="quiz-score">0 pts</div>
+                    </div>
+                    <button onclick="resetAllExercises()" class="ml-2 p-2 hover:bg-white/20 rounded-lg transition" title="Reiniciar todos los ejercicios">
+                        🔄
+                    </button>
+                </div>
+            </div>
+
+            <!-- Exercises Filter / Pager -->
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterExercises('all')" class="ex-filter-btn px-3 py-1.5 text-xs rounded-lg bg-brand-600 text-white font-medium" data-excat="all">Todos (40)</button>
+                    <button onclick="filterExercises('articles')" class="ex-filter-btn px-3 py-1.5 text-xs rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300" data-excat="articles">Artículos & Objetos (10)</button>
+                    <button onclick="filterExercises('plurals')" class="ex-filter-btn px-3 py-1.5 text-xs rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300" data-excat="plurals">Plurales Reg. e Irreg. (10)</button>
+                    <button onclick="filterExercises('demonstratives')" class="ex-filter-btn px-3 py-1.5 text-xs rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300" data-excat="demonstratives">Demostrativos & Ropa (10)</button>
+                    <button onclick="filterExercises('adjectives')" class="ex-filter-btn px-3 py-1.5 text-xs rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300" data-excat="adjectives">Adjetivos & Descripción (10)</button>
+                </div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                    Sugerencia: Completa los ejercicios para verificar tus conocimientos.
+                </div>
+            </div>
+
+            <!-- Exercises List Container -->
+            <div id="exercises-list-container" class="space-y-4">
+                <!-- Dynamically injected 40 exercises -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <div class="flex items-center justify-center space-x-2">
+                <span class="font-brand font-extrabold text-lg text-slate-800 dark:text-white">idíos<span class="text-sky-600">linguas</span></span>
+                <span class="text-xs text-slate-400">• ACADEMIA DE IDIOMAS</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400"><strong>English A1 Mastery Project - Tema 3</strong> — Sustantivos, Artículos, Plurales, Demostrativos y Adjetivos.</p>
+            <p class="text-[11px] text-slate-400 dark:text-slate-500">Soporte con Web Speech API y validación automática de ejercicios.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Helper function to shuffle words randomly for reorder exercises
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            if (arr.length > 1 && arr.join(' ') === array.join(' ')) {
+                [arr[0], arr[1]] = [arr[1], arr[0]];
+            }
+            return arr;
+        }
+
+        // Clean up punctuation spaces when comparing sentences
+        function normalizeSentence(str) {
+            return str
+                .replace(/\s+([.,?!])/g, '$1')
+                .trim()
+                .toLowerCase();
+        }
+
+        // Speech Synthesis Settings
+        let speechRate = 0.9;
+        function toggleTtsSpeed() {
+            if (speechRate === 0.9) {
+                speechRate = 0.65;
+                document.getElementById('speed-text').innerText = 'Lento';
+            } else {
+                speechRate = 0.9;
+                document.getElementById('speed-text').innerText = 'Normal';
+            }
+        }
+
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) {
+                alertModal("Tu navegador no soporta síntesis de voz.");
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = speechRate;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function alertModal(msg) {
+            const div = document.createElement('div');
+            div.className = 'fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4';
+            div.innerHTML = `
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl max-w-sm w-full text-center shadow-xl border border-slate-200 dark:border-slate-700">
+                    <p class="text-slate-800 dark:text-slate-200 font-medium mb-4">${msg}</p>
+                    <button onclick="this.parentElement.parentElement.remove()" class="px-5 py-2 bg-brand-600 text-white font-medium rounded-lg hover:bg-brand-700 transition">Entendido</button>
+                </div>
+            `;
+            document.body.appendChild(div);
+        }
+
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+            const icon = document.getElementById('theme-icon');
+            icon.innerText = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+        }
+
+        function switchTab(tab) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('tab-active'));
+            document.getElementById(`tab-${tab}`).classList.add('tab-active');
+
+            document.getElementById('section-vocab').classList.add('hidden');
+            document.getElementById('section-dialogues').classList.add('hidden');
+            document.getElementById('section-exercises').classList.add('hidden');
+
+            document.getElementById(`section-${tab}`).classList.remove('hidden');
+        }
+
+        // Vocabulary Database - Tema 3
+        const vocabularyData = [
+            // Category 1: Artículos y Objetos Cotidianos
+            { id: 1, category: 'articles', word: 'a / an', translation: 'Un / Una (Artículo indefinido)', example: 'I have a book and an apple.', exTrans: 'Tengo un libro y una manzana.', icon: '🍎' },
+            { id: 2, category: 'articles', word: 'the', translation: 'El / La / Los / Las (Artículo definido)', example: 'The computer is on the desk.', exTrans: 'La computadora está sobre el escritorio.', icon: '💻' },
+            { id: 3, category: 'articles', word: 'Apple', translation: 'Manzana (Usa "an")', example: 'An apple a day is good.', exTrans: 'Una manzana al día es buena.', icon: '🍎' },
+            { id: 4, category: 'articles', word: 'Book', translation: 'Libro', example: 'This is an open book.', exTrans: 'Este es un libro abierto.', icon: '📖' },
+            { id: 5, category: 'articles', word: 'Pen / Pencil', translation: 'Bolígrafo / Lápiz', example: 'I need a pen and a pencil.', exTrans: 'Necesito un bolígrafo y un lápiz.', icon: '✏️' },
+            { id: 6, category: 'articles', word: 'Desk / Chair', translation: 'Escritorio / Silla', example: 'The chair is near the desk.', exTrans: 'La silla está cerca del escritorio.', icon: '🪑' },
+            { id: 7, category: 'articles', word: 'Bag / Phone', translation: 'Bolso/Mochila / Teléfono', example: 'My phone is in the bag.', exTrans: 'Mi teléfono está en el bolso.', icon: '🎒' },
+            { id: 8, category: 'articles', word: 'Computer', translation: 'Computadora / Ordenador', example: 'It is a new computer.', exTrans: 'Es una computadora nueva.', icon: '🖥️' },
+            { id: 9, category: 'articles', word: 'Key / Umbrella', translation: 'Llave / Sombrilla (Usa "an umbrella")', example: 'An umbrella for the rain.', exTrans: 'Un paraguas para la lluvia.', icon: '☂️' },
+            { id: 10, category: 'articles', word: 'Car / House', translation: 'Carro / Casa', example: 'The car is in front of the house.', exTrans: 'El carro está frente a la casa.', icon: '🚗' },
+            { id: 11, category: 'articles', word: 'Dog / Cat', translation: 'Perro / Gato', example: 'The dog and the cat are friendly.', exTrans: 'El perro y el gato son amigables.', icon: '🐶' },
+
+            // Category 2: Plurales Regulares e Irregulares
+            { id: 12, category: 'plurals', word: 'Man ➔ Men', translation: 'Hombre ➔ Hombres (Irregular)', example: 'Two men are in the car.', exTrans: 'Dos hombres están en el carro.', icon: '👨‍👨' },
+            { id: 13, category: 'plurals', word: 'Woman ➔ Women', translation: 'Mujer ➔ Mujeres (Irregular)', example: 'Three women are doctors.', exTrans: 'Tres mujeres son doctoras.', icon: '👩‍👩' },
+            { id: 14, category: 'plurals', word: 'Child ➔ Children', translation: 'Niño(a) ➔ Niños/Hijos (Irregular)', example: 'The children are happy.', exTrans: 'Los niños están felices.', icon: '🧒' },
+            { id: 15, category: 'plurals', word: 'Person ➔ People', translation: 'Persona ➔ Personas/Gente (Irregular)', example: 'Many people are in the park.', exTrans: 'Muchas personas están en el parque.', icon: '👥' },
+            { id: 16, category: 'plurals', word: 'Foot ➔ Feet', translation: 'Pie ➔ Pies (Irregular)', example: 'My feet are cold.', exTrans: 'Mis pies están fríos.', icon: '🦶' },
+            { id: 17, category: 'plurals', word: 'Tooth ➔ Teeth', translation: 'Diente ➔ Dientes (Irregular)', example: 'Clean teeth are healthy.', exTrans: 'Los dientes limpios son saludables.', icon: '🦷' },
+            { id: 18, category: 'plurals', word: 'Mouse ➔ Mice', translation: 'Ratón ➔ Ratones (Irregular)', example: 'There are two mice in the garden.', exTrans: 'Hay dos ratones en el jardín.', icon: '🐭' },
+            { id: 19, category: 'plurals', word: 'Box ➔ Boxes / Watch ➔ Watches', translation: 'Caja ➔ Cajas / Reloj ➔ Relojes (-es)', example: 'These boxes are big.', exTrans: 'Estas cajas son grandes.', icon: '📦' },
+
+            // Category 3: Demostrativos y Ropa / Objetos Personales
+            { id: 20, category: 'demonstratives', word: 'This / That', translation: 'Este(a) (cerca) / Ese(a)/Aquel(la) (lejos)', example: 'This is my shirt, that is your coat.', exTrans: 'Esta es mi camisa, ese es tu abrigo.', icon: '👉' },
+            { id: 21, category: 'demonstratives', word: 'These / Those', translation: 'Estos(as) (cerca) / Esos(as)/Aquellos(as) (lejos)', example: 'These are my shoes, those are yours.', exTrans: 'Estos son mis zapatos, aquellos son los tuyos.', icon: '👇' },
+            { id: 22, category: 'demonstratives', word: 'Shirt / T-shirt', translation: 'Camisa / Camiseta', example: 'This white shirt is clean.', exTrans: 'Esta camisa blanca está limpia.', icon: '👔' },
+            { id: 23, category: 'demonstratives', word: 'Pants / Trousers', translation: 'Pantalones (Siempre plural)', example: 'These pants are comfortable.', exTrans: 'Estos pantalones son cómodos.', icon: '👖' },
+            { id: 24, category: 'demonstratives', word: 'Shoes / Coat', translation: 'Zapatos / Abrigo', example: 'Those brown shoes are new.', exTrans: 'Aquellos zapatos marrones son nuevos.', icon: '👞' },
+            { id: 25, category: 'demonstratives', word: 'Jacket / Hat', translation: 'Chaqueta / Sombrero-Gorra', example: 'This jacket is warm.', exTrans: 'Esta chaqueta es abrigada.', icon: '🧥' },
+            { id: 26, category: 'demonstratives', word: 'Glasses / Watch', translation: 'Gafas-Lentes / Reloj de pulsera', example: 'Those glasses are expensive.', exTrans: 'Esas gafas son costosas.', icon: '👓' },
+            { id: 27, category: 'demonstratives', word: 'Wallet', translation: 'Billetera / Cartera', example: 'This wallet is in my bag.', exTrans: 'Esta billetera está en mi bolso.', icon: '👛' },
+
+            // Category 4: Adjetivos Calificativos
+            { id: 28, category: 'adjectives', word: 'Big / Small', translation: 'Grande / Pequeño(a)', example: 'A big house and a small car.', exTrans: 'Una casa grande y un carro pequeño.', icon: '📐' },
+            { id: 29, category: 'adjectives', word: 'Old / New', translation: 'Viejo(a) / Nuevo(a)', example: 'This computer is old, that one is new.', exTrans: 'Esta computadora es vieja, esa es nueva.', icon: '🆕' },
+            { id: 30, category: 'adjectives', word: 'Expensive / Cheap', translation: 'Costoso(a) / Barato(a)', example: 'That watch is very expensive.', exTrans: 'Ese reloj es muy costoso.', icon: '🏷️' },
+            { id: 31, category: 'adjectives', word: 'Nice / Good / Bad', translation: 'Agradable-Bonito / Bueno(a) / Malo(a)', example: 'She is a nice person. It is a good day.', exTrans: 'Ella es una buena persona. Es un buen día.', icon: '⭐' }
+        ];
+
+        // Dialogues Database
+        const dialoguesData = [
+            {
+                id: 1,
+                title: "1. De compras en la tienda de ropa (Clothes & Demonstratives)",
+                context: "Ana está buscando ropa en una tienda y consulta con el vendedor.",
+                lines: [
+                    { speaker: "Ana", en: "Excuse me, how much is this red shirt?", es: "Disculpe, ¿cuánto cuesta esta camisa roja?" },
+                    { speaker: "Clerk", en: "This shirt is $20. It is cheap and nice!", es: "Esta camisa cuesta $20. ¡Es barata y bonita!" },
+                    { speaker: "Ana", en: "Great! And what about those brown shoes over there?", es: "¡Genial! ¿Y qué hay de aquellos zapatos marrones allá?" },
+                    { speaker: "Clerk", en: "Those shoes are very popular. They are $50.", es: "Esos zapatos son muy populares. Cuestan $50." },
+                    { speaker: "Ana", en: "Oh, those are expensive. Can I see these glasses?", es: "Oh, esos son costosos. ¿Puedo ver estas gafas?" },
+                    { speaker: "Clerk", en: "Sure! These glasses are new and high quality.", es: "¡Claro! Estas gafas son nuevas y de alta calidad." }
+                ]
+            },
+            {
+                id: 2,
+                title: "2. En el salón de clases (Articles & Classroom Objects)",
+                context: "Tom y Lucas están alistando sus materiales para la clase.",
+                lines: [
+                    { speaker: "Tom", en: "Do you have an umbrella? It is raining outside.", es: "¿Tienes un paraguas? Está lloviendo afuera." },
+                    { speaker: "Lucas", en: "Yes, I have an umbrella in my bag. Where is the teacher?", es: "Sí, tengo un paraguas en mi bolso. ¿Dónde está el profesor?" },
+                    { speaker: "Tom", en: "He is at the desk with a new computer.", es: "Él está en el escritorio con una computadora nueva." },
+                    { speaker: "Lucas", en: "Is that a book on your chair?", es: "¿Es eso un libro sobre tu silla?" },
+                    { speaker: "Tom", en: "No, it isn't. It is an English dictionary.", es: "No, no lo es. Es un diccionario de inglés." }
+                ]
+            },
+            {
+                id: 3,
+                title: "3. En el parque familiar (Plurals & Descriptions)",
+                context: "Carla y David observan a las personas y animales en el parque.",
+                lines: [
+                    { speaker: "Carla", en: "Look! There are many people in the park today.", es: "¡Mira! Hay muchas personas en el parque hoy." },
+                    { speaker: "David", en: "Yes! Those children are playing with a big dog.", es: "¡Sí! Aquellos niños están jugando con un perro grande." },
+                    { speaker: "Carla", en: "Two men are sitting under the tree. They have a cat.", es: "Dos hombres están sentados bajo el árbol. Tienen un gato." },
+                    { speaker: "David", en: "And these women are reading books. It is a good day!", es: "Y estas mujeres están leyendo libros. ¡Es un buen día!" }
+                ]
+            }
+        ];
+
+        // 40 Exercises Database - Tema 3
+        const exercisesData = [
+            // Category: Artículos & Objetos (1-10)
+            { id: 1, category: 'articles', type: 'mc', question: "Selecciona el artículo correcto: I have _____ apple on my desk.", options: ["a", "an", "the", "two"], answer: "an", exp: "Usamos 'an' antes de sustantivos que inician con sonido de vocal ('apple')." },
+            { id: 2, category: 'articles', type: 'mc', question: "Elige la opción correcta: She needs _____ new book.", options: ["an", "a", "these", "those"], answer: "a", exp: "Usamos 'a' antes de sustantivos singulares que inician con consonante ('new book')." },
+            { id: 3, category: 'articles', type: 'fill', question: "Completa con el artículo indefinido correcto (a / an): He is carrying _____ umbrella.", answer: "an", exp: "'Umbrella' empieza con sonido vocálico, por lo que requiere 'an'." },
+            { id: 4, category: 'articles', type: 'fill', question: "Completa con el artículo indefinido correcto (a / an): Look at that! It is _____ cat.", answer: "a", exp: "'Cat' comienza con consonante, por lo que lleva 'a'." },
+            { id: 5, category: 'articles', type: 'reorder', question: "Ordena la oración: [ key / is / The / on / table / the / . ]", words: ["The", "key", "is", "on", "the", "table", "."], answer: "The key is on the table.", exp: "Sujeto ('The key') + verbo 'is' + complemento de lugar." },
+            { id: 6, category: 'articles', type: 'mc', question: "¿Cuál es el objeto? 'You use it to talk to friends and surf the internet.'", options: ["chair", "phone", "hat", "shoes"], answer: "phone", exp: "'Phone' (teléfono) se usa para hablar y navegar en internet." },
+            { id: 7, category: 'articles', type: 'fill', question: "Escribe en inglés 'un escritorio': It is _____ desk.", answer: "a", exp: "Se utiliza el artículo indefinido 'a' antes de 'desk'." },
+            { id: 8, category: 'articles', type: 'mc', question: "¿Cuándo se utiliza el artículo 'an'?", options: ["Antes de vocales", "Antes de consonantes", "Solo con plurales", "Nunca"], answer: "Antes de vocales", exp: "'An' se usa antes de palabras que inician con sonido de vocal (a, e, i, o, u)." },
+            { id: 9, category: 'articles', type: 'reorder', question: "Ordena la oración: [ computer / a / This / is / new / . ]", words: ["This", "is", "a", "new", "computer", "."], answer: "This is a new computer.", exp: "Demostrativo + is + artículo + adjetivo + sustantivo." },
+            { id: 10, category: 'articles', type: 'fill', question: "Completa con el artículo 'a' o 'an': She has _____ computer.", answer: "a", exp: "'Computer' inicia con consonante, se usa 'a'." },
+
+            // Category: Plurales Regulares e Irregulares (11-20)
+            { id: 11, category: 'plurals', type: 'mc', question: "¿Cuál es el plural irregular correcto de 'child'?", options: ["childs", "childes", "children", "childrens"], answer: "children", exp: "El plural irregular de 'child' es 'children'." },
+            { id: 12, category: 'plurals', type: 'mc', question: "¿Cuál es el plural irregular de 'person'?", options: ["persons", "people", "peoples", "persones"], answer: "people", exp: "El plural común e irregular de 'person' es 'people'." },
+            { id: 13, category: 'plurals', type: 'fill', question: "Escribe el plural irregular de 'man': Two _____ are in the office.", answer: "men", exp: "El plural de 'man' cambia la vocal a 'men'." },
+            { id: 14, category: 'plurals', type: 'fill', question: "Escribe el plural irregular de 'woman': Three _____ are engineers.", answer: "women", exp: "El plural de 'woman' es 'women'." },
+            { id: 15, category: 'plurals', type: 'mc', question: "¿Cuál es el plural de 'foot'?", options: ["foots", "feets", "feet", "footies"], answer: "feet", exp: "'Foot' cambia su vocal interna a 'feet' en plural." },
+            { id: 16, category: 'plurals', type: 'reorder', question: "Ordena la oración: [ happy / children / The / are / . ]", words: ["The", "children", "are", "happy", "."], answer: "The children are happy.", exp: "Sujeto plural + verbo 'are' + adjetivo." },
+            { id: 17, category: 'plurals', type: 'fill', question: "Escribe el plural regular de 'box': There are three _____.", answer: "boxes", exp: "Las palabras terminadas en -x forman el plural añadiendo '-es' (boxes)." },
+            { id: 18, category: 'plurals', type: 'mc', question: "¿Cuál es el plural de 'mouse'?", options: ["mouses", "mice", "mices", "meece"], answer: "mice", exp: "El plural irregular de 'mouse' es 'mice'." },
+            { id: 19, category: 'plurals', type: 'fill', question: "Escribe el plural irregular de 'tooth': Brush your _____ every day.", answer: "teeth", exp: "'Tooth' (diente) cambia a 'teeth' (dientes)." },
+            { id: 20, category: 'plurals', type: 'mc', question: "Identifica la frase gramaticalmente correcta:", options: ["Two mans are doctors.", "Two men are doctors.", "Two mens are doctors.", "Two man is doctors."], answer: "Two men are doctors.", exp: "'Men' es el plural de 'man' y lleva el verbo plural 'are'." },
+
+            // Category: Demostrativos & Ropa (21-30)
+            { id: 21, category: 'demonstratives', type: 'mc', question: "¿Qué demostrativo usas para UN objeto SINGULAR que está CERCA?", options: ["this", "that", "these", "those"], answer: "this", exp: "'This' se utiliza para cosas singulares cercanas (este/esta)." },
+            { id: 22, category: 'demonstratives', type: 'mc', question: "¿Qué demostrativo usas para varios objetos PLURALES que están LEJOS?", options: ["this", "that", "these", "those"], answer: "those", exp: "'Those' se utiliza para objetos en plural lejanos (esos/aquellos)." },
+            { id: 23, category: 'demonstratives', type: 'fill', question: "Completa con demostrativo cercano singular: _____ is my new wallet.", answer: "This", exp: "'This' indica un objeto singular cercano." },
+            { id: 24, category: 'demonstratives', type: 'fill', question: "Completa con demostrativo lejano plural: Look at _____ shoes over there!", answer: "those", exp: "'Over there' indica lejanía, y 'shoes' es plural, por ende 'those'." },
+            { id: 25, category: 'demonstratives', type: 'reorder', question: "Ordena la pregunta: [ these / Are / your / glasses / ? ]", words: ["Are", "these", "your", "glasses", "?"], answer: "Are these your glasses?", exp: "Pregunta interrogativa: Verbo 'Are' + 'these' + poseedor + objeto + ?" },
+            { id: 26, category: 'demonstratives', type: 'mc', question: "¿Cómo se dice 'Pantalones' en inglés?", options: ["Shirt", "Hat", "Pants", "Coat"], answer: "Pants", exp: "'Pants' (o 'trousers') significa pantalones y siempre es plural." },
+            { id: 27, category: 'demonstratives', type: 'fill', question: "Escribe la palabra en inglés para 'Abrigo': Put on your _____.", answer: "coat", exp: "'Coat' significa abrigo o saco." },
+            { id: 28, category: 'demonstratives', type: 'mc', question: "Si algo está en plural y cerca de ti, utilizas:", options: ["this", "that", "these", "those"], answer: "these", exp: "'These' expresa objetos en plural cercanos (estos/estas)." },
+            { id: 29, category: 'demonstratives', type: 'reorder', question: "Ordena la oración: [ jacket / is / That / warm / . ]", words: ["That", "jacket", "is", "warm", "."], answer: "That jacket is warm.", exp: "Demostrativo singular lejano 'That' + sustantivo + is + adjetivo." },
+            { id: 30, category: 'demonstratives', type: 'fill', question: "Completa con demostrativo lejano singular: _____ car in the street is old.", answer: "That", exp: "'That' se usa para un objeto singular lejano." },
+
+            // Category: Adjetivos Calificativos & Descripción (31-40)
+            { id: 31, category: 'adjectives', type: 'mc', question: "¿Cuál es el opuesto de 'expensive' (costoso)?", options: ["cheap", "big", "old", "bad"], answer: "cheap", exp: "'Cheap' significa barato o de bajo costo." },
+            { id: 32, category: 'adjectives', type: 'mc', question: "¿En qué posición van los adjetivos en inglés respecto al sustantivo?", options: ["Antes del sustantivo", "Después del sustantivo", "Al final de la frase siempre", "Donde sea"], answer: "Antes del sustantivo", exp: "En inglés los adjetivos anteceden al sustantivo (ej. 'a red shirt')." },
+            { id: 33, category: 'adjectives', type: 'fill', question: "Escribe el opuesto de 'big' (grande): It is a _____ house.", answer: "small", exp: "El opuesto de 'big' es 'small' (pequeño)." },
+            { id: 34, category: 'adjectives', type: 'fill', question: "Escribe el opuesto de 'old' (viejo/antiguo): I bought a _____ phone.", answer: "new", exp: "El opuesto de 'old' para cosas es 'new' (nuevo)." },
+            { id: 35, category: 'adjectives', type: 'reorder', question: "Ordena la oración: [ watch / is / This / expensive / . ]", words: ["This", "watch", "is", "expensive", "."], answer: "This watch is expensive.", exp: "Sujeto + verbo To Be + adjetivo calificativo." },
+            { id: 36, category: 'adjectives', type: 'mc', question: "Traduce: 'Una casa grande'", options: ["A house big", "A big house", "Big a house", "The big house"], answer: "A big house", exp: "Estructura: Artículo 'A' + adjetivo 'big' + sustantivo 'house'." },
+            { id: 37, category: 'adjectives', type: 'fill', question: "Escribe el adjetivo para 'Bueno': It is a _____ day.", answer: "good", exp: "'Good' significa bueno/a." },
+            { id: 38, category: 'adjectives', type: 'mc', question: "¿Qué adjetivo significa 'malo'?", options: ["Nice", "Good", "Bad", "Cheap"], answer: "Bad", exp: "'Bad' es el adjetivo para malo o de mala calidad." },
+            { id: 39, category: 'adjectives', type: 'reorder', question: "Ordena la oración: [ red / She / a / coat / has / . ]", words: ["She", "has", "a", "red", "coat", "."], answer: "She has a red coat.", exp: "Sujeto + verbo 'has' + artículo 'a' + adjetivo 'red' + sustantivo 'coat'." },
+            { id: 40, category: 'adjectives', type: 'fill', question: "Completa con el adjetivo 'agradable/bonito': He is a _____ person.", answer: "nice", exp: "'Nice' expresa agradable, simpático o bonito." }
+        ];
+
+        let userAnswers = {};
+        const reorderBuffers = {};
+
+        // Render Vocabulary Grid
+        function renderVocab(filter = 'all', search = '') {
+            const container = document.getElementById('vocab-cards-container');
+            container.innerHTML = '';
+
+            const filtered = vocabularyData.filter(item => {
+                const matchCat = filter === 'all' || item.category === filter;
+                const matchSearch = item.word.toLowerCase().includes(search.toLowerCase()) || 
+                                    item.translation.toLowerCase().includes(search.toLowerCase());
+                return matchCat && matchSearch;
+            });
+
+            if(filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full text-center py-12 text-slate-500 dark:text-slate-400">
+                        No se encontraron términos con esos criterios.
+                    </div>
+                `;
+                return;
+            }
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 hover:shadow-md transition flex flex-col justify-between group";
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-3xl">${item.icon}</span>
+                            <button onclick="speakText('${item.word.replace(/'/g, "\\'")}')" class="p-2 rounded-full bg-brand-50 dark:bg-slate-700 text-brand-600 dark:text-brand-400 hover:bg-brand-100 dark:hover:bg-slate-600 transition" title="Escuchar pronunciación">
+                                🔊
+                            </button>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">${item.word}</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium mb-3">${item.translation}</p>
+                        <div class="bg-slate-50 dark:bg-slate-900/60 p-3 rounded-xl border border-slate-100 dark:border-slate-700/50">
+                            <p class="text-xs font-semibold text-slate-700 dark:text-slate-300">"${item.example}"</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${item.exTrans}</p>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function filterVocab(cat) {
+            document.querySelectorAll('.vocab-filter-btn').forEach(btn => {
+                if(btn.dataset.cat === cat) {
+                    btn.classList.remove('bg-slate-100', 'dark:bg-slate-700', 'text-slate-700', 'dark:text-slate-300');
+                    btn.classList.add('bg-brand-600', 'text-white');
+                } else {
+                    btn.classList.remove('bg-brand-600', 'text-white');
+                    btn.classList.add('bg-slate-100', 'dark:bg-slate-700', 'text-slate-700', 'dark:text-slate-300');
+                }
+            });
+            const searchVal = document.getElementById('vocab-search').value;
+            renderVocab(cat, searchVal);
+        }
+
+        function searchVocab() {
+            const searchVal = document.getElementById('vocab-search').value;
+            const activeBtn = document.querySelector('.vocab-filter-btn.bg-brand-600');
+            const activeCat = activeBtn ? activeBtn.dataset.cat : 'all';
+            renderVocab(activeCat, searchVal);
+        }
+
+        // Render Dialogues
+        function renderDialogues() {
+            const container = document.getElementById('dialogues-container');
+            container.innerHTML = '';
+
+            dialoguesData.forEach(dialogue => {
+                const card = document.createElement('div');
+                card.className = "bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col justify-between";
+                
+                let linesHtml = dialogue.lines.map((line, idx) => `
+                    <div class="p-3 rounded-xl ${idx % 2 === 0 ? 'bg-slate-50 dark:bg-slate-900/50' : 'bg-white dark:bg-slate-800'} border border-slate-100 dark:border-slate-700/50">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">${line.speaker}</span>
+                            <button onclick="speakText('${line.en.replace(/'/g, "\\'")}')" class="text-xs text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 transition" title="Escuchar esta frase">🔊</button>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-800 dark:text-slate-100 mt-1">${line.en}</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${line.es}</p>
+                    </div>
+                `).join('');
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white">${dialogue.title}</h3>
+                        </div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4 italic">${dialogue.context}</p>
+                        <div class="space-y-2">
+                            ${linesHtml}
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Render Exercises List
+        function renderExercises(filter = 'all') {
+            const container = document.getElementById('exercises-list-container');
+            container.innerHTML = '';
+
+            const filtered = exercisesData.filter(ex => filter === 'all' || ex.category === filter);
+
+            filtered.forEach(ex => {
+                const isAnswered = userAnswers[ex.id]?.isCorrect !== undefined;
+                const isCorrect = userAnswers[ex.id]?.isCorrect;
+
+                const exCard = document.createElement('div');
+                exCard.id = `ex-card-${ex.id}`;
+                exCard.className = `p-5 rounded-2xl border transition ${
+                    isAnswered 
+                        ? (isCorrect ? 'bg-emerald-50/50 dark:bg-emerald-950/20 border-emerald-300 dark:border-emerald-800' : 'bg-rose-50/50 dark:bg-rose-950/20 border-rose-300 dark:border-rose-800')
+                        : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'
+                }`;
+
+                let bodyHtml = '';
+
+                // Multiple Choice
+                if (ex.type === 'mc') {
+                    const opts = ex.options.map(opt => {
+                        const selected = userAnswers[ex.id]?.userVal === opt;
+                        return `
+                            <button onclick="submitAnswer(${ex.id}, '${opt.replace(/'/g, "\\'")}')" ${isAnswered ? 'disabled' : ''} 
+                                class="px-4 py-2.5 rounded-xl border text-sm font-medium text-left transition w-full sm:w-auto ${
+                                    selected 
+                                        ? (isCorrect ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-rose-600 text-white border-rose-600')
+                                        : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+                                }">
+                                ${opt}
+                            </button>
+                        `;
+                    }).join(' ');
+
+                    bodyHtml = `<div class="flex flex-wrap gap-2 mt-3">${opts}</div>`;
+                } 
+                // Fill-in-the-blank
+                else if (ex.type === 'fill') {
+                    const currentVal = userAnswers[ex.id]?.userVal || '';
+                    bodyHtml = `
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mt-3">
+                            <input type="text" id="fill-input-${ex.id}" value="${currentVal}" ${isAnswered ? 'disabled' : ''} 
+                                placeholder="Tu respuesta aquí..." 
+                                class="px-4 py-2 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl text-sm outline-none focus:ring-2 focus:ring-brand-500 text-slate-800 dark:text-slate-100 min-w-[200px]">
+                            ${!isAnswered ? `
+                                <button onclick="submitFill(${ex.id})" class="px-5 py-2 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm rounded-xl transition">
+                                    Verificar
+                                </button>
+                            ` : ''}
+                        </div>
+                    `;
+                }
+                // Reorder Words
+                else if (ex.type === 'reorder') {
+                    if (!reorderBuffers[ex.id]) {
+                        reorderBuffers[ex.id] = {
+                            selectedIndices: [],
+                            shuffledWords: shuffleArray(ex.words)
+                        };
+                    }
+
+                    const buffer = reorderBuffers[ex.id];
+                    const currentWords = buffer.selectedIndices.map(idx => buffer.shuffledWords[idx]);
+
+                    bodyHtml = `
+                        <div class="space-y-3 mt-3">
+                            <div id="reorder-target-${ex.id}" class="min-h-[48px] p-2 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl flex flex-wrap gap-2 items-center">
+                                ${currentWords.map((w, idx) => `
+                                    <span class="px-3 py-1 bg-brand-100 dark:bg-brand-900/50 text-brand-700 dark:text-brand-300 text-sm font-semibold rounded-lg border border-brand-200 dark:border-brand-700 flex items-center space-x-1">
+                                        <span>${w}</span>
+                                        ${!isAnswered ? `<button onclick="removeWord(${ex.id}, ${idx})" class="text-brand-500 hover:text-brand-800 dark:hover:text-brand-200 ml-1 font-bold">×</button>` : ''}
+                                    </span>
+                                `).join('')}
+                                ${currentWords.length === 0 ? '<span class="text-xs text-slate-400">Haz clic en las palabras abajo para construir la oración...</span>' : ''}
+                            </div>
+
+                            ${!isAnswered ? `
+                                <div class="flex flex-wrap gap-2">
+                                    ${buffer.shuffledWords.map((w, wordIdx) => {
+                                        const isSelected = buffer.selectedIndices.includes(wordIdx);
+                                        if (isSelected) return '';
+                                        return `
+                                            <button onclick="addWord(${ex.id}, ${wordIdx})" class="px-3 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium rounded-lg transition">
+                                                + ${w}
+                                            </button>
+                                        `;
+                                    }).join('')}
+                                </div>
+                                <div class="pt-1">
+                                    <button onclick="submitReorder(${ex.id})" class="px-5 py-2 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm rounded-xl transition">
+                                        Comprobar Oración
+                                    </button>
+                                </div>
+                            ` : ''}
+                        </div>
+                    `;
+                }
+
+                // Feedback Banner
+                let feedbackHtml = '';
+                if (isAnswered) {
+                    feedbackHtml = `
+                        <div class="mt-4 p-3 rounded-xl ${isCorrect ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200' : 'bg-rose-100 dark:bg-rose-900/40 text-rose-800 dark:text-rose-200'} text-xs space-y-1">
+                            <p class="font-bold">${isCorrect ? '✅ ¡Correcto!' : '❌ Respuesta Incorrecta'}</p>
+                            <p><strong>Solución:</strong> ${ex.answer}</p>
+                            <p class="text-slate-600 dark:text-slate-300 mt-1">💡 <em>Explicación: ${ex.exp}</em></p>
+                        </div>
+                    `;
+                }
+
+                exCard.innerHTML = `
+                    <div class="flex items-start justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-xs font-bold px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">
+                                #${ex.id}
+                            </span>
+                            <span class="text-xs font-medium text-slate-400 capitalize">
+                                ${ex.category}
+                            </span>
+                        </div>
+                        <button onclick="speakText('${ex.question.replace(/'/g, "\\'")}')" class="text-slate-400 hover:text-brand-600 text-sm" title="Escuchar pregunta">🔊</button>
+                    </div>
+
+                    <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mt-2">${ex.question}</p>
+
+                    ${bodyHtml}
+                    ${feedbackHtml}
+                `;
+
+                container.appendChild(exCard);
+            });
+        }
+
+        function addWord(exId, wordIdx) {
+            if (!reorderBuffers[exId]) return;
+            if (!reorderBuffers[exId].selectedIndices.includes(wordIdx)) {
+                reorderBuffers[exId].selectedIndices.push(wordIdx);
+                updateReorderUI();
+            }
+        }
+
+        function removeWord(exId, posInSelected) {
+            if (!reorderBuffers[exId]) return;
+            reorderBuffers[exId].selectedIndices.splice(posInSelected, 1);
+            updateReorderUI();
+        }
+
+        function updateReorderUI() {
+            const activeBtn = document.querySelector('.ex-filter-btn.bg-brand-600');
+            renderExercises(activeBtn ? activeBtn.dataset.excat : 'all');
+        }
+
+        function submitReorder(exId) {
+            const ex = exercisesData.find(e => e.id === exId);
+            const buffer = reorderBuffers[exId];
+            if (!buffer) return;
+
+            const userWords = buffer.selectedIndices.map(i => buffer.shuffledWords[i]);
+            if (userWords.length === 0) {
+                alertModal("Por favor selecciona al menos una palabra antes de comprobar.");
+                return;
+            }
+
+            const userStr = userWords.join(' ');
+            const isCorrect = normalizeSentence(userStr) === normalizeSentence(ex.answer);
+
+            userAnswers[exId] = {
+                isCorrect,
+                userVal: userStr,
+                selectedWords: userWords
+            };
+
+            updateProgress();
+            const activeBtn = document.querySelector('.ex-filter-btn.bg-brand-600');
+            renderExercises(activeBtn ? activeBtn.dataset.excat : 'all');
+        }
+
+        function submitFill(exId) {
+            const input = document.getElementById(`fill-input-${exId}`);
+            if (!input || !input.value.trim()) {
+                alertModal("Por favor escribe una respuesta antes de verificar.");
+                return;
+            }
+
+            const ex = exercisesData.find(e => e.id === exId);
+            const userVal = input.value.trim();
+            const isCorrect = userVal.toLowerCase() === ex.answer.toLowerCase();
+
+            userAnswers[exId] = {
+                isCorrect,
+                userVal
+            };
+
+            updateProgress();
+            const activeBtn = document.querySelector('.ex-filter-btn.bg-brand-600');
+            renderExercises(activeBtn ? activeBtn.dataset.excat : 'all');
+        }
+
+        function submitAnswer(exId, selectedOpt) {
+            const ex = exercisesData.find(e => e.id === exId);
+            const isCorrect = selectedOpt.toLowerCase() === ex.answer.toLowerCase();
+
+            userAnswers[exId] = {
+                isCorrect,
+                userVal: selectedOpt
+            };
+
+            updateProgress();
+            const activeBtn = document.querySelector('.ex-filter-btn.bg-brand-600');
+            renderExercises(activeBtn ? activeBtn.dataset.excat : 'all');
+        }
+
+        function filterExercises(cat) {
+            document.querySelectorAll('.ex-filter-btn').forEach(btn => {
+                if (btn.dataset.excat === cat) {
+                    btn.classList.remove('bg-slate-100', 'dark:bg-slate-700', 'text-slate-700', 'dark:text-slate-300');
+                    btn.classList.add('bg-brand-600', 'text-white');
+                } else {
+                    btn.classList.remove('bg-brand-600', 'text-white');
+                    btn.classList.add('bg-slate-100', 'dark:bg-slate-700', 'text-slate-700', 'dark:text-slate-300');
+                }
+            });
+            renderExercises(cat);
+        }
+
+        function updateProgress() {
+            const keys = Object.keys(userAnswers).filter(k => userAnswers[k].isCorrect !== undefined);
+            const totalAnswered = keys.length;
+            const correctCount = keys.filter(k => userAnswers[k].isCorrect).length;
+
+            document.getElementById('quiz-progress').innerText = `${totalAnswered} / 40`;
+            document.getElementById('quiz-score').innerText = `${correctCount * 10} pts`;
+        }
+
+        function resetAllExercises() {
+            for (let member in userAnswers) delete userAnswers[member];
+            for (let member in reorderBuffers) delete reorderBuffers[member];
+            updateProgress();
+            filterExercises('all');
+        }
+
+        window.onload = function() {
+            renderVocab();
+            renderDialogues();
+            renderExercises();
+        };
+    </script>
+</body>
+</html>
